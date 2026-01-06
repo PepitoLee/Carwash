@@ -1,0 +1,7 @@
+{
+  "name": "fooooooooooooooooooooooooo",
+  "description": "Premium Car Wash Membership Application for Chimbote & Nuevo Chimbote offering scheduling, staff selection, and exclusive membership benefits.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
